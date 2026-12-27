@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const PROJECT_API = "http://localhost:5000/api/projects";
-const RESEARCHER_API = "http://localhost:5000/api/researchers";
+const PROJECT_API = "https://sspl-portal-api.onrender.com/api/projects";
+
+const RESEARCHER_API = "https://sspl-portal-api.onrender.com/api/researchers";
 
 const emptyProject = {
     title: "",
