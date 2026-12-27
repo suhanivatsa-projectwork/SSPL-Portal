@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Advanced Semiconductor Materials",
+    "domain": "Semiconductor Technology",
+    "year": 2026,
+    "status": "Ongoing",
+    "progress": 65,
+    "description": "Research on advanced semiconductor materials and their applications."
+  },
+  {
+    "id": 2,
+    "title": "Electronic Materials Research",
+    "domain": "Electronic Materials",
+    "year": 2025,
+    "status": "Completed",
+    "progress": 100,
+    "description": "Study of electronic materials for technological applications."
+  }
+]
